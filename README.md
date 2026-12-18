@@ -30,7 +30,7 @@
 
 ---
 
-## 📌 Sobre o projeto
+## Sobre o projeto
 
 O **BPM — Baía na Palma da Mão** é um protótipo de plataforma cívica desenvolvido para centralizar informações e serviços de interesse público em **Baía da Traição, Paraíba**.
 
@@ -42,7 +42,7 @@ O projeto foi concebido como uma solução **leve, modular e mobile-first**, com
 > **Solução:** um hub cívico simples para serviços, comunicados e participação comunitária.  
 > **Impacto esperado:** mais acesso à informação, visibilidade das demandas e aproximação entre população e gestão pública.
 
-## 🎯 Objetivos
+## Objetivos
 
 - Centralizar informações úteis sobre serviços, saúde, ações comunitárias e eventos.
 - Facilitar o registro e o acompanhamento de demandas da população.
@@ -51,14 +51,14 @@ O projeto foi concebido como uma solução **leve, modular e mobile-first**, com
 - Oferecer uma experiência adaptada a dispositivos móveis.
 - Demonstrar uma estrutura modular que possa evoluir com novos serviços.
 
-## ✨ Funcionalidades
+## Funcionalidades
 
-### 🏠 Página inicial
+### Página inicial
 - Painel visual costeiro com representação ilustrativa da maré.
 - Exibição de até três destaques ativos do módulo de Informações e Serviços.
 - Avisos vigentes e organização de conteúdos expirados no histórico.
 
-### 🏥 Informações e Serviços
+### Informações e Serviços
 
 O módulo reúne quatro áreas:
 
@@ -69,7 +69,7 @@ O módulo reúne quatro áreas:
 | **Eventos & Prefeitura** | Agenda, eventos, audiências e comunicados. |
 | **Serviços & Contatos** | Informações sobre serviços municipais, coleta e contatos úteis. |
 
-### 📣 Chamados comunitários
+### Chamados comunitários
 - Registro e consulta de solicitações.
 - Fluxo de acompanhamento: **Aberto → Em andamento → Resolvido**.
 - Protocolo sequencial.
@@ -82,9 +82,9 @@ O módulo reúne quatro áreas:
 - Atualização de informações, avisos, serviços e chamados.
 - Controles de publicação e validade dos conteúdos.
 
-> ⚠️ **Atenção:** a autenticação administrativa atual é apenas demonstrativa e funciona no próprio navegador. Não oferece segurança adequada para uso público ou produção.
+>  **Atenção:** a autenticação administrativa atual é apenas demonstrativa e funciona no próprio navegador. Não oferece segurança adequada para uso público ou produção.
 
-### ♿ Personalização e acessibilidade
+### Personalização e acessibilidade
 - Temas Claro, Papel e Noturno.
 - Fundos Costeiro, Grade técnica e Liso.
 - Paletas de cores e opção de cor personalizada.
@@ -93,7 +93,7 @@ O módulo reúne quatro áreas:
 - Modais com fechamento por `Escape` e gerenciamento de foco.
 - Respeito à preferência do sistema por movimento reduzido.
 
-### 💾 Persistência e backup
+### Persistência e backup
 - Armazenamento local com `localStorage`.
 - Exportação e importação de backup em JSON.
 - Validação de estrutura e limite de 5 MB para arquivos de backup.
@@ -101,7 +101,7 @@ O módulo reúne quatro áreas:
 
 ---
 
-## 🧰 Tecnologias
+## Tecnologias
 
 | Tecnologia | Aplicação |
 |---|---|
@@ -116,7 +116,7 @@ O módulo reúne quatro áreas:
 
 **Sem dependências de build:** o projeto não exige Node.js, gerenciador de pacotes ou etapa de compilação.
 
-## 🗂️ Estrutura do projeto
+## Estrutura do projeto
 
 ```text
 bpm-baia-na-palma-da-mao/
@@ -152,7 +152,7 @@ bpm-baia-na-palma-da-mao/
 | `data/seed-demo.js` | Carregamento dos dados de demonstração. |
 | `data/seed-demo.json` | Conjunto de dados demonstrativos. |
 
-## 🧭 Arquitetura simplificada
+## Arquitetura simplificada
 
 ```mermaid
 flowchart TD
@@ -170,7 +170,7 @@ A aplicação funciona inteiramente no navegador. A camada de serviço concentra
 
 ---
 
-## 🚀 Instalação
+## Instalação
 
 ### Executar localmente
 
@@ -187,7 +187,7 @@ A aplicação funciona inteiramente no navegador. A camada de serviço concentra
 
 Não é necessário instalar dependências.
 
-## 🔐 Acesso demonstrativo
+## Acesso demonstrativo
 
 A versão atual inclui dados fictícios para apresentação e testes.
 
@@ -200,7 +200,7 @@ A versão atual inclui dados fictícios para apresentação e testes.
 
 ---
 
-## ⚠️ Dados, privacidade e limitações
+## Dados, privacidade e limitações
 
 Esta versão é um **protótipo frontend**. Os dados são armazenados no `localStorage` do navegador, e não em um servidor centralizado.
 
@@ -213,13 +213,13 @@ Isso significa que:
 - A área administrativa não possui autenticação segura no servidor.
 - A aplicação não possui backend ou banco de dados centralizado.
 
-### 🌊 Sobre a informação de maré
+### Sobre a informação de maré
 
-A representação da maré é ilustrativa e seu estágio é informado manualmente. A animação visual não corresponde a uma medição oficial e não consulta uma API meteorológica ou oceanográfica em tempo real.
+A representação da maré é ilustrativa e seu estágio é informado manualmente. A animação visual não corresponde a uma medição oficial e não consulta uma API meteorológica ou oceanográfica em tempo real por enquanto.
 
 **Não utilize essa representação para decisões de navegação, segurança ou previsão de condições marítimas.**
 
-### 🏗️ Antes de uma implantação real
+### Antes de uma implantação real
 
 Para evoluir o protótipo para um serviço municipal, será necessário:
 
@@ -234,7 +234,7 @@ Para evoluir o protótipo para um serviço municipal, será necessário:
 
 ---
 
-## 🗺️ Roadmap
+## Roadmap
 
 - [x] Estrutura inicial da plataforma.
 - [x] Centralização de Informações e Serviços.
@@ -251,7 +251,7 @@ Para evoluir o protótipo para um serviço municipal, será necessário:
 
 ---
 
-## 🤝 Contribuição
+## Contribuição
 
 Sugestões, identificação de problemas e propostas de melhoria são bem-vindas.
 
@@ -268,7 +268,7 @@ Nenhuma licença de uso foi especificada nesta versão. Até que uma licença se
 
 ---
 
-## 📊 Painel do repositório
+## Painel do repositório
 
 > Os indicadores abaixo usam serviços externos e dependem do endereço público do repositório. Substitua `SEU_USUARIO` pelo seu usuário ou organização do GitHub. O nome do repositório considerado é `BPM-Baia-na-Palma-da-Mao`. O gráfico opcional mostra a atividade pública do perfil mantenedor, não apenas deste repositório.
 

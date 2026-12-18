@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌊 BPM — Baía na Palma da Mão
+# BPM — Baía na Palma da Mão
 
 ### Tecnologia cívica para conectar pessoas, serviços e informações públicas.
 
